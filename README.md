@@ -1189,6 +1189,7 @@ Third-party guides are useful for orientation and mock questions, but they are *
 | Resource | Notes |
 |---|---|
 | [Claude Certification Guide](https://claudecertificationguide.com/) | Free mock exams and study guides |
+| [**Claude certification practice exams**](https://szymonpaluch.com/claude-certification-practice-exams) 🆓 | Use the unofficial timed mocks to find weak domains, then review the explanations in study mode. |
 | [FlashGenius — Claude Certifications](https://flashgenius.net/guides/claude-certifications-the-complete-2026-guide-to-all-four-anthropic-exams) | Four-exam overview |
 | [Claude Directory — Architect exam guide](https://www.claudedirectory.org/blog/anthropic-claude-certification-program) | Domain weightings, prep approach |
 
